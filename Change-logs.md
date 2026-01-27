@@ -1,0 +1,1 @@
+Change logs for the various editions of the game.
